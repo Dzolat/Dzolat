@@ -1,18 +1,26 @@
-# Alan Stec · Dzolat
+<p align="center">
+  <a href="https://github.com/Celestial-Core-Official"><img src="./horizon.png" width="100%" alt="Alan Stec · @Dzolat · Celestial Core — pixel sunset over a mountain forest"></a>
+</p>
 
-I write C++ for the Polish Olympiad in Informatics and build developer tools at [Celestial Core](https://github.com/Celestial-Core-Official).
+<p align="center">
+  I train for the Polish Olympiad in Informatics in C++.<br>
+  When a test breaks my solution, I want to know how small I can make it.
+</p>
 
-### What I’m working on
+<p align="center">
+  <a href="https://github.com/Celestial-Core-Official/ForgeCP"><strong>ForgeCP</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Celestial-Core-Official">Celestial Core</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/rKdRbqg3nQ">Discord</a>
+</p>
 
-**[ForgeCP](https://github.com/Celestial-Core-Official/ForgeCP)** started with a question I keep running into during practice. My fast solution passes the samples, but does it agree with the slow one?
+### On my desk
 
-I can now run both on the same inputs and see exactly where their answers differ. Next I want to turn a failing test with thousands of numbers into one small enough to work through on paper.
+**[ForgeCP](https://github.com/Celestial-Core-Official/ForgeCP)** &nbsp; / &nbsp; TypeScript · VS Code
 
-### Two projects to explore
+My favorite [test case](https://github.com/Celestial-Core-Official/ForgeCP/blob/main/examples/bug.json) is `4 0`. A program that subtracts instead of adding passes it. Try `7 2` and the two answers split. ForgeCP runs both programs side by side. Next up is shrinking failures automatically.
 
-| Project | Try this |
-| --- | --- |
-| [Shrtly](https://github.com/Dzolat/Shrtly) · TypeScript, PostgreSQL | [Watch the demo](https://youtu.be/5XP4OWm2nDY) to see custom short links, QR codes and click counts. |
-| [Search Engine](https://github.com/Dzolat/Search-Engine) · C++23 | Run the two-file example. Search for `tree`, then `tree graph`, and see why BM25 changes the order. |
+**[Shrtly](https://github.com/Dzolat/Shrtly)** &nbsp; / &nbsp; Next.js · PostgreSQL  
+Short links with custom names, QR codes and click counts. [Watch the demo ↗](https://youtu.be/5XP4OWm2nDY)
 
-[Discord](https://discord.gg/rKdRbqg3nQ) · [Celestial Core](https://celestialcore.cc)
+**[Search Engine](https://github.com/Dzolat/Search-Engine)** &nbsp; / &nbsp; C++23  
+A terminal search engine for local notes. [Two tiny files](https://github.com/Dzolat/Search-Engine#try-it-with-two-files) show why adding one word can flip the ranking.
