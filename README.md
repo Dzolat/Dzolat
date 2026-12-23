@@ -1,42 +1,18 @@
-<div align="center">
+# Alan Stec · Dzolat
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=header&text=RealDzolat&fontSize=70&fontColor=ffffff&fontAlign=50&fontAlignY=55&animation=fadeIn&theme=tokyonight" /><br/>
+I write C++ for the Polish Olympiad in Informatics and build developer tools at [Celestial Core](https://github.com/Celestial-Core-Official).
 
-<a href="https://discord.gg/rKdRbqg3nQ"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+### What I’m working on
 
-</div>
+**[ForgeCP](https://github.com/Celestial-Core-Official/ForgeCP)** started with a question I keep running into during practice. My fast solution passes the samples, but does it agree with the slow one?
 
-## Tech Stack
+I can now run both on the same inputs and see exactly where their answers differ. Next I want to turn a failing test with thousands of numbers into one small enough to work through on paper.
 
-<div align="center">
+### Two projects to explore
 
-**Web**
+| Project | Try this |
+| --- | --- |
+| [Shrtly](https://github.com/Dzolat/Shrtly) · TypeScript, PostgreSQL | [Watch the demo](https://youtu.be/5XP4OWm2nDY) to see custom short links, QR codes and click counts. |
+| [Search Engine](https://github.com/Dzolat/Search-Engine) · C++23 | Run the two-file example. Search for `tree`, then `tree graph`, and see why BM25 changes the order. |
 
-<img src="https://skillicons.dev/icons?i=vite,js,ts,react" height="42" />
-
-**Backend & Systems**
-
-<img src="https://skillicons.dev/icons?i=nodejs,rust,cpp,cs,powershell,lua" height="42" />
-
-**Tooling**
-
-<img src="https://skillicons.dev/icons?i=discordjs,figma" height="42" />
-
-</div>
-
-## Github Info
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dzolat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dzolat&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" height="170" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Dzolat&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br/>
+[Discord](https://discord.gg/rKdRbqg3nQ) · [Celestial Core](https://celestialcore.cc)
