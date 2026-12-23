@@ -1,26 +1,21 @@
 <p align="center">
-  <a href="https://github.com/Celestial-Core-Official"><img src="./horizon.png" width="100%" alt="Alan Stec · @Dzolat · Celestial Core — pixel sunset over a mountain forest"></a>
+  <a href="https://github.com/Celestial-Core-Official"><img width="100%" src="./horizon.png" alt="Alan Stec · @Dzolat · Celestial Core"></a>
+  <img width="100%" src="./art/intro.svg" alt="I train for the Polish Olympiad in Informatics in C++ and build developer tools.">
+  <img width="100%" src="./art/tools.svg" alt="C++, Rust, Lua, TypeScript, Node.js, React, Next.js, PostgreSQL, Git and CMake">
 </p>
 
 <p align="center">
-  I train for the Polish Olympiad in Informatics in C++.<br>
-  When a test breaks my solution, I want to know how small I can make it.
+  <a href="https://github.com/Celestial-Core-Official/ForgeCP"><img width="32%" src="./art/forge.svg" alt="ForgeCP — C++ sample runner for VS Code and CLI"></a>
+  <a href="https://github.com/Dzolat/Shrtly"><img width="32%" src="./art/short.svg" alt="Shrtly — short links and QR codes with Next.js and SQL"></a>
+  <a href="https://github.com/Dzolat/Search-Engine"><img width="32%" src="./art/search.svg" alt="Search Engine — BM25 ranking in C++23"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Celestial-Core-Official/ForgeCP"><strong>ForgeCP</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Celestial-Core-Official">Celestial Core</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/rKdRbqg3nQ">Discord</a>
+  <a href="https://github.com/Dzolat?tab=overview"><img width="100%" src="./art/activity.svg" alt="Public GitHub contribution calendar through December 23, 2026"></a>
 </p>
 
-### On my desk
+<p align="center">
+  <a href="https://github.com/Celestial-Core-Official"><strong>Celestial Core</strong></a>　✦　<a href="https://discord.gg/rKdRbqg3nQ"><strong>Discord</strong></a>　✦　<a href="https://github.com/Dzolat?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-**[ForgeCP](https://github.com/Celestial-Core-Official/ForgeCP)** &nbsp; / &nbsp; TypeScript · VS Code
-
-My favorite [test case](https://github.com/Celestial-Core-Official/ForgeCP/blob/main/examples/bug.json) is `4 0`. A program that subtracts instead of adding passes it. Try `7 2` and the two answers split. ForgeCP runs both programs side by side. Next up is shrinking failures automatically.
-
-**[Shrtly](https://github.com/Dzolat/Shrtly)** &nbsp; / &nbsp; Next.js · PostgreSQL  
-Short links with custom names, QR codes and click counts. [Watch the demo ↗](https://youtu.be/5XP4OWm2nDY)
-
-**[Search Engine](https://github.com/Dzolat/Search-Engine)** &nbsp; / &nbsp; C++23  
-A terminal search engine for local notes. [Two tiny files](https://github.com/Dzolat/Search-Engine#try-it-with-two-files) show why adding one word can flip the ranking.
+<img width="100%" src="./art/night.svg" alt="Moonlight over the forest">
